@@ -1,0 +1,5 @@
+# This directory is a Syncthing folder marker.
+# Do not delete.
+
+folderID: ztmo1-nacdp
+created: 2025-08-13T20:49:27+07:00

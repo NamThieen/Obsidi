@@ -1,0 +1,180 @@
+{
+  "main": {
+    "id": "640342d81bc376bf",
+    "type": "split",
+    "children": [
+      {
+        "id": "19d69541ad8c5f85",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "33930ac349a8f1dd",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Bài viết/Tìm hiểu 80 năm ngày thành lập lực lượng CSGT.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Tìm hiểu 80 năm ngày thành lập lực lượng CSGT"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "f2c4876d6651abed",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "fe7858c6bec72725",
+        "type": "leaf",
+        "state": {
+          "type": "file-explorer",
+          "state": {
+            "sortOrder": "alphabetical",
+            "autoReveal": false
+          },
+          "icon": "lucide-folder-closed",
+          "title": "Files"
+        }
+      },
+      {
+        "id": "9bb06f384be05210",
+        "type": "leaf",
+        "state": {
+          "type": "search",
+          "state": {
+            "query": "",
+            "matchingCase": false,
+            "explainSearch": false,
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical"
+          },
+          "icon": "lucide-search",
+          "title": "Search"
+        }
+      },
+      {
+        "id": "39d616bf0a13f116",
+        "type": "leaf",
+        "state": {
+          "type": "tag",
+          "state": {
+            "sortOrder": "frequency",
+            "useHierarchy": true
+          },
+          "icon": "lucide-tags",
+          "title": "Tags"
+        }
+      },
+      {
+        "id": "21e5681de7960716",
+        "type": "leaf",
+        "state": {
+          "type": "bookmarks",
+          "state": {},
+          "icon": "lucide-bookmark",
+          "title": "Bookmarks"
+        }
+      }
+    ],
+    "currentTab": 0
+  },
+  "right": {
+    "id": "ded8eccdef740040",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "d793272cf5a301db",
+        "type": "leaf",
+        "state": {
+          "type": "backlink",
+          "state": {
+            "file": "Toán 12/B1. Tính đơn điệu và cực trị của hàm số/1.1. Tính đơn điệu của hàm số.md",
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical",
+            "showSearch": false,
+            "searchQuery": "",
+            "backlinkCollapsed": false,
+            "unlinkedCollapsed": true
+          },
+          "icon": "links-coming-in",
+          "title": "Backlinks"
+        }
+      },
+      {
+        "id": "76b7a8e369c95f0f",
+        "type": "leaf",
+        "state": {
+          "type": "outgoing-link",
+          "state": {
+            "file": "Uh.md",
+            "linksCollapsed": false,
+            "unlinkedCollapsed": true
+          },
+          "icon": "links-going-out",
+          "title": "Outgoing links"
+        }
+      },
+      {
+        "id": "f62e226e26469229",
+        "type": "leaf",
+        "state": {
+          "type": "outline",
+          "state": {
+            "file": "Uh.md"
+          },
+          "icon": "lucide-list",
+          "title": "Outline"
+        }
+      }
+    ],
+    "currentTab": 0
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "audio-recorder:Start/stop recording": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "33930ac349a8f1dd",
+  "lastOpenFiles": [
+    "Toán 12/B1. Tính đơn điệu và cực trị của hàm số/1.1. Tính đơn điệu của hàm số.md",
+    "Toán 12/B1. Tính đơn điệu và cực trị của hàm số/1.2. Cực trị của hàm số.md",
+    "Ngân hàng.md",
+    "WAITING.md",
+    "Tranh thai.md",
+    "Hjj.canvas",
+    "C.md",
+    "pi.md",
+    "Topic 2.md",
+    "Untitled",
+    "thong_ke_ban_giao_ds_hs_dau_nam (2).pdf",
+    "Cont.md",
+    "Untitled.canvas",
+    "Untitled 3.md",
+    "ĐỊA.md",
+    "Topic.md",
+    "Hjk.md",
+    "B.md",
+    "Untitled.md",
+    "Uh.md",
+    "7.md",
+    "Untitled 1.md",
+    "Untitled 2.md",
+    "H",
+    "Hh"
+  ]
+}

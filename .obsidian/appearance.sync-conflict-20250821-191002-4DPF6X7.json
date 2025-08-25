@@ -1,0 +1,14 @@
+{
+  "cssTheme": "Adwaita",
+  "nativeMenus": true,
+  "interfaceFontFamily": "Adwaita Sans",
+  "textFontFamily": "Adwaita Sans",
+  "monospaceFontFamily": "",
+  "baseFontSize": 17,
+  "baseFontSizeAction": true,
+  "showViewHeader": true,
+  "enabledCssSnippets": [
+    "Hide-button"
+  ],
+  "accentColor": "#5c82f5"
+}

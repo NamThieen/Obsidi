@@ -1,0 +1,21 @@
+{
+  "Components@@tab-autohide": true,
+  "Components@@status-bar-autohide": true,
+  "Components@@Ribbon-autohide": true,
+  "Components@@nav-header-autohide": true,
+  "Components@@tab-title-bar-autohide": true,
+  "Components@@CTA-BTN-enable": true,
+  "Components@@folder-font-bold": true,
+  "Components@@file-icon-remove": false,
+  "Components@@colorful-folder": true,
+  "Components@@outline-enhanced": true,
+  "Appearance-dark@@card-layout-open-dark": true,
+  "com-github-birneee-obsidian-adwaita@@adwaita-mod": "adwaita-mod-linux-only",
+  "com-github-birneee-obsidian-adwaita@@adwaita-window-button-maximize-hide": true,
+  "com-github-birneee-obsidian-adwaita@@adwaita-window-button-minimize-hide": true,
+  "com-github-birneee-obsidian-adwaita@@adwaita-mod-scale": 1,
+  "com-github-birneee-obsidian-adwaita@@adwaita-window-button-close-hide": false,
+  "com-github-birneee-obsidian-adwaita@@adwaita-tabs-short": false,
+  "com-github-birneee-obsidian-adwaita@@adwaita-font": "adwaita-font-linux-only",
+  "com-github-birneee-obsidian-adwaita@@adwaita-colors": "adwaita-colors-linux-only"
+}

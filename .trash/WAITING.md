@@ -1,0 +1,11 @@
+- b. Có 2 cách:
+	- Cách 1: Trong khung nhìn bảng dữ liệu, trỏ chuột vào ô tên cột, nhấn giữ chuột trái thì đường biên trái cột sẽ được làm nổi bật, kéo thả sang vị trí mới.
+	- Cách 2: trong khung nhìn thiết kế: trỏ chuột vào ô vuông kề bên trái tên cột, nhấn giữ chuột trái, kéo thả sang vị trí mới.
+- Câu 3: Biểu mẫu một bản ghi thường hiển thị dưới dạng hai cột: cột trái thường là các tên trường dữ liệu, cột phải là các ô dữ liệu.
+	- a. Có thể sửa đổi các tên ở cột trái vì nó chỉ là nhãn gợi ý. Việc này không ảnh hưởng đến CSDL.
+	- b. Có thể sửa đổi các tên ở cột phải . Nhưng nó làm thay đổi dữ liệu trong bảng CSDL.
+- Câu 5: Những phần tử (control) chứa trong biểu mẫu, báo cáo, gồm những loại phần tử nào? Sự khác nhau giữa chúng là gì?
+	- Có 2 loại phần tử thường thấy trong mọi biểu mẫu, báo cáo là hộp dữ liệu và nhãn tên.
+		- Hộp dữ liệu có kết buộc với mục dữ liệu trong bảng CSDL, để hiển thị nội dung và có thể sửa đổi mục dữ liệu đó.
+		- Nhãn tên là hộp văn bản thông thường, hiển thị văn bản và có thể sửa đổi khi cần thiết, không ảnh hưởng đến dữ liệu trong CSDL
+-
